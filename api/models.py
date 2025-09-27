@@ -1,5 +1,5 @@
 import sqlite3
-from config import DATABASE_PATH
+from .config import DATABASE_PATH  # ✅ Import relatif pour compatibilité avec Vercel et exécution en module
 
 def create_table():
     conn = sqlite3.connect(DATABASE_PATH)

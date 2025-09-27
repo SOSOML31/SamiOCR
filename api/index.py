@@ -4,9 +4,10 @@ from PIL import Image
 import io
 import logging
 
-from ocr_engine import extract_text
-from database import get_info_by_plaque
-from models import create_table
+# ✅ Import relatifs pour exécution en tant que module
+from .ocr_engine import extract_text
+from .database import get_info_by_plaque
+from .models import create_table
 
 app = Flask(__name__)
 CORS(app)
