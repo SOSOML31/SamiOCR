@@ -127,7 +127,7 @@
     formData.append('image', blob, 'capture.png');
 
     // Envoie la requête
-    fetch('http://localhost:8080/ocr', {
+    fetch('https://sami-ocr.vercel.app/api/ocr', {
       method: 'POST',
       body: formData
     })
